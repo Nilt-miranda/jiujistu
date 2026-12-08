@@ -16,11 +16,13 @@ export default function Dashboard() {
 
   return (
     <div className="space-y-5">
-      <h1><Mark className="mx-auto w-40" /></h1>
-      <div>
-        <p className="text-xs uppercase tracking-wide text-zinc-500">{today}</p>
-        <p className="text-2xl font-bold">Bora treinar, {nameOf(userId)}? 🥋</p>
-      </div>
+      <header className="flex items-center justify-between gap-3">
+        <div className="min-w-0">
+          <p className="text-xs uppercase tracking-wide text-zinc-500">{today}</p>
+          <p className="text-xl font-bold">Bora treinar, {nameOf(userId)}?&nbsp;🥋</p>
+        </div>
+        <h1 className="shrink-0"><Mark className="w-16" /></h1>
+      </header>
       <p className="text-sm text-zinc-400"><b className="text-white">{workouts.length}</b> {workouts.length === 1 ? 'treino registrado' : 'treinos registrados'} na nossa jornada</p>
       <div className="grid grid-cols-2 gap-3">
         {people.map((p) => {

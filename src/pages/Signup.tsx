@@ -3,7 +3,7 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import BeltPicker from '../components/BeltPicker'
 import FormError from '../components/FormError'
-import Logo from '../components/Logo'
+import Mark from '../components/Mark'
 import { supabase } from '../lib/supabase'
 import type { BeltColor } from '../lib/types'
 import { toEmail, USERNAME } from '../lib/username'
@@ -72,7 +72,7 @@ export default function Signup() {
   return (
     <form onSubmit={submit} noValidate className="mx-auto max-w-sm space-y-4 px-6 py-6">
       <Link to="/login" className="flex w-fit items-center gap-2 py-1 text-sm text-zinc-400"><ArrowLeft size={18} />Voltar para entrar</Link>
-      <Logo className="mx-auto size-32" />
+      <Mark className="mx-auto w-28" />
       <h1 className="text-center text-2xl font-bold">Criar conta</h1>
       <label className="block text-sm text-zinc-400">Seu nome (aparece no app)
         <input className="field mt-1 text-white" name="name" data-label="seu nome" autoComplete="name" maxLength={30} required />
