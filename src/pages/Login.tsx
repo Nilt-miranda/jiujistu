@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import FormError from '../components/FormError'
+import Logo from '../components/Logo'
 import { supabase } from '../lib/supabase'
 import { toEmail } from '../lib/username'
 import { firstProblem } from '../lib/validate'
@@ -26,7 +27,7 @@ export default function Login() {
 
   return (
     <form onSubmit={submit} noValidate className="mx-auto flex min-h-dvh max-w-sm flex-col justify-center gap-4 px-6">
-      <h1 className="text-center text-4xl font-black tracking-widest">JIU RAT 🥋</h1>
+      <h1><Logo className="mx-auto size-48" /></h1>
       <p className="mb-4 text-center text-zinc-400">Nossa jornada no tatame.</p>
       <input className="field" name="user" data-label="o usuário" placeholder="Usuário" autoComplete="username" autoCapitalize="none" required />
       <input className="field" name="password" data-label="a senha" type="password" placeholder="Senha" autoComplete="current-password" required />

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Avatar from '../components/Avatar'
 import Belt from '../components/Belt'
 import Grappling from '../components/Grappling'
+import Mark from '../components/Mark'
 import WorkoutCard from '../components/WorkoutCard'
 import { useData } from '../lib/data'
 import { isoDate } from '../lib/format'
@@ -15,7 +16,7 @@ export default function Dashboard() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-black tracking-widest">JIU RAT</h1>
+      <h1><Mark className="mx-auto w-40" /></h1>
       <div>
         <p className="text-xs uppercase tracking-wide text-zinc-500">{today}</p>
         <p className="text-2xl font-bold">Bora treinar, {nameOf(userId)}? 🥋</p>

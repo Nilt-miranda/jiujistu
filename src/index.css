@@ -20,3 +20,5 @@ body { @apply bg-mat text-white antialiased; }
   --color-red-400: #dc2626;
 }
 :root[data-theme='light'] .btn { color: #ffffff; }
+.light-only, :root[data-theme='light'] .dark-only { display: none; }
+:root[data-theme='light'] .light-only { display: block; }
