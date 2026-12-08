@@ -9,6 +9,7 @@ import Dashboard from './pages/Dashboard'
 import Gallery from './pages/Gallery'
 import History from './pages/History'
 import Login from './pages/Login'
+import Reports from './pages/Reports'
 import Settings from './pages/Settings'
 import Signup from './pages/Signup'
 import WorkoutDetail from './pages/WorkoutDetail'
@@ -43,6 +44,7 @@ export default function App() {
           <Route path="/galeria" element={<Gallery />} />
           <Route path="/treino/:id" element={<WorkoutDetail />} />
           <Route path="/ajustes" element={<Settings />} />
+          <Route path="/ajustes/relatorios" element={<Reports />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

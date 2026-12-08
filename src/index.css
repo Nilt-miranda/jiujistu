@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @theme { --color-mat:#0b0c0d; --color-card:#16181a; --color-line:#272a2e; --color-ok:#22c55e; }
-:root { color-scheme: dark; }
+/* gráficos: ano escolhido em verde, ano anterior em cinza */
+:root { color-scheme: dark; --chart-now: #16a34a; --chart-before: #71717a; }
 body { @apply bg-mat text-white antialiased; }
 .field { @apply w-full min-w-0 rounded-xl border border-line bg-card px-4 py-3 text-base outline-none focus:border-ok; }
 .btn { @apply flex w-full items-center justify-center gap-2 rounded-2xl bg-ok px-4 py-4 font-bold text-black disabled:opacity-50; }
@@ -9,6 +10,8 @@ body { @apply bg-mat text-white antialiased; }
 /* Modo claro: troca as cores do tema. Aqui "white" é a cor do texto principal. */
 :root[data-theme='light'] {
   color-scheme: light;
+  --chart-now: #15803d;
+  --chart-before: #8f8f98;
   --color-mat: #f4f4f5;
   --color-card: #ffffff;
   --color-line: #d4d4d8;

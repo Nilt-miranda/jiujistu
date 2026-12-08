@@ -1,5 +1,6 @@
-import { Camera, LogOut, Moon, Sun } from 'lucide-react'
+import { Camera, ChartColumn, ChevronRight, LogOut, Moon, Sun } from 'lucide-react'
 import { useState, type ChangeEvent } from 'react'
+import { Link } from 'react-router-dom'
 import Avatar from '../components/Avatar'
 import Belt from '../components/Belt'
 import BeltPicker from '../components/BeltPicker'
@@ -88,6 +89,9 @@ export default function Settings() {
           {photoError && <p role="alert" className="text-sm text-red-400">{photoError}</p>}
         </div>
       </section>
+      <Link to="/ajustes/relatorios" className="flex items-center gap-3 rounded-2xl border border-line bg-card p-4 font-semibold">
+        <ChartColumn size={20} className="text-ok" />Relatórios do ano<ChevronRight size={18} className="ml-auto text-zinc-500" />
+      </Link>
       <section className="space-y-2">
         <h2 className="font-bold">Sua faixa</h2>
         <BeltPicker value={belt} onChange={changeBelt} disabled={busy} />
